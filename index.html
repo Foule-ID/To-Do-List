@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>To Do List</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Your To Do list</h1>
+        <div id="todo-container">
+            <div class="input-group">
+                <input type="text" id="todo-input" placeholder="Add a new task..." />
+                <button id="add-button">Add</button>
+            </div>
+            <div id="errorMessage" class="error-message"></div>
+            <ul id="todo-list" class="todo-list"></ul>
+            <div id="pagination" class="pagination"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
